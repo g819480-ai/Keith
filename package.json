@@ -1,3 +1,4 @@
+
 {
   "name": "KEITH-MD",
   "version": "4.0.0",
@@ -24,6 +25,7 @@
     "adm-zip": "latest",
     "pdfkit": "latest",
     "socks-proxy-agent": "latest",
+    "adm-zip": "latest",
     "canvas": "*",
     "body-parser": "latest",
     "buffer": "^6.0.3",
@@ -57,5 +59,8 @@
     "pg": "latest",
     "util": "latest",
     "wa-sticker-formatter": "latest"
+  },
+  "overrides": {
+    "p-queue": "6.2.1"
   }
 }
